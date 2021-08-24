@@ -5,15 +5,19 @@
 * 지정된 코드 오너의 리뷰는 꼭 받아야 한다.
 * 팀장인 김지혜만 main 브랜치에 접근 가능
 
+* feature - 기능적인 부분
+* hotfix - 급한 버그 수정
+* bugfix - 버그 수정
+
 ```
 main
 develop
-feature
-hotfix
-bugfix/#{number}
+feature/#{issue_number}
+hotfix/#{issue_number}
+bugfix/#{issue_number}
 ```
 
-`feature` -> `develop` -> `main`
+`develop` -> `main`
 
 ### Commit Convention
 
