@@ -1,4 +1,7 @@
 ## Title
+* 핵심 내용을 간결하게 적는다.
+* .(온점)을 사용하지 않는다.
+* 분류 - 세부내용
 
 ## Comment(Issue Template)
 ### bug_report
@@ -69,5 +72,7 @@ ex)
 * ![refactoring](https://img.shields.io/badge/refactoring-C5DEF5?style=flat) - 리팩토링
 
 ### Project
+2021년 커뮤니티 프로젝트 (To do 상태)
 
 ### Milestone
+알고리즘 스킬스 (목표 진척도)
