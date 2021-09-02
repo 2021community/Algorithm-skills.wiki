@@ -17,4 +17,4 @@
 
 ##  📃 Reference
 
-[참고자료]()
+[참고자료](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%93%9A-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C-%F0%9F%93%9A)
