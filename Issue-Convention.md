@@ -58,7 +58,7 @@ ex)
 
 ## Side bar
 ### Assignees
-이슈를 해결할 사람
+이슈를 해결할 사람으로 지정한다.
 
 ### Labels
 * ![bugfix](https://img.shields.io/badge/bugfix-FBCA04?style=flat) - 버그 수정 
@@ -72,7 +72,7 @@ ex)
 * ![refactoring](https://img.shields.io/badge/refactoring-C5DEF5?style=flat) - 리팩토링
 
 ### Project
-2021년 커뮤니티 프로젝트 (To do 상태)
+현재 진행중인 프로젝트인 **2021년 커뮤니티 프로젝트**로 지정한다.
 
 ### Milestone
-알고리즘 스킬스 (목표 진척도)
+**알고리즘 스킬스**로 지정한다.
