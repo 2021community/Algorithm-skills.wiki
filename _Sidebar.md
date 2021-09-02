@@ -1,4 +1,6 @@
 ##  🚪 Guide
+[Issue Convention](https://github.com/2021community/Algorithm-skills/wiki/Issue-Convention)
+
 [Branch Convention](https://github.com/2021community/Algorithm-skills/wiki/Branch-Convention)
 
 [Commit Convention](https://github.com/2021community/Algorithm-skills/wiki/Commit-Convention)
