@@ -7,6 +7,8 @@
 
 [Pull request Convention](https://github.com/2021community/Algorithm-skills/wiki/Pull-request-Convention)
 
+[버전 체계 관리](https://github.com/2021community/Algorithm-skills/wiki/%EB%B2%84%EC%A0%84-%EC%B2%B4%EA%B3%84-%EC%A0%95%EB%A6%AC)
+
 ## 💻 What to do
 
 [역할](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%EC%97%AD%ED%95%A0-%F0%9F%91%A9%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6)
