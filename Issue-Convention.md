@@ -61,15 +61,19 @@ ex)
 이슈를 해결할 사람으로 지정한다.
 
 ### Labels
-* ![bugfix](https://img.shields.io/badge/bugfix-FBCA04?style=flat) - 버그 수정 
-* ![wonfix](https://img.shields.io/badge/wonfix-ffffff?style=flat) - 기능의 문제나 오타 발생
-* ![block](https://img.shields.io/badge/block-5319E7?style=flat) - 블록 추가/삭제/수정
-* ![documentation](https://img.shields.io/badge/documentation-0075ca?style=flat) - 문서
-* ![enhancement](https://img.shields.io/badge/enhancement-000000?style=flat) - 새로운 기능
-* ![help wanted](https://img.shields.io/badge/helpwanted-008672?style=flat) - 도움이 필요함
-* ![hotfix](https://img.shields.io/badge/hotfix-B60205?style=flat) - 빠른 버그 수정
-* ![question](https://img.shields.io/badge/question-0E8A16?style=flat) - 질문 요청
-* ![refactoring](https://img.shields.io/badge/refactoring-C5DEF5?style=flat) - 리팩토링
+작업내용에 해당되는 Label을 지정한다.<br>
+
+|Label|내용|
+|:---:|:---:|
+|![enhancement](https://img.shields.io/badge/enhancement-000000?style=flat)|새로운 기능|
+|![block](https://img.shields.io/badge/block-5319E7?style=flat)|블록 추가/삭제/수정|
+|![documentation](https://img.shields.io/badge/documentation-0075ca?style=flat)|문서|
+|![help wanted](https://img.shields.io/badge/helpwanted-008672?style=flat)|도움이 필요함|
+|![question](https://img.shields.io/badge/question-0E8A16?style=flat)|질문 요청|
+|![refactoring](https://img.shields.io/badge/refactoring-C5DEF5?style=flat)|리팩토링|
+|![wonfix](https://img.shields.io/badge/wonfix-ffffff?style=flat)|기능의 문제나 오타 발생|
+|![bugfix](https://img.shields.io/badge/bugfix-FBCA04?style=flat)|버그 수정|
+|![hotfix](https://img.shields.io/badge/hotfix-B60205?style=flat)|빠른 버그 수정|
 
 ### Project
 현재 진행중인 프로젝트인 **2021년 커뮤니티 프로젝트**로 지정한다.
