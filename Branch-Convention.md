@@ -22,3 +22,6 @@ ex) ``feature/#47-moonhyung`` <br> <br>
 
 `feature`/`bugfix` -> `develop` -> `main` <br>
 　　　　　　　　　　`hotfix` -> `main`
+
+🚨 주의 사항 
+* 새로운 브랜치를 분기 할 때, 꼭 **develop** 브랜치로부터 분기한다.
