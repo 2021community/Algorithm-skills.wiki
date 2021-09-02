@@ -55,6 +55,7 @@ ex)
 
 ## Side bar
 ### Assignees
+이슈를 해결할 사람
 
 ### Labels
 * ![bugfix](https://img.shields.io/badge/bugfix-FBCA04?style=flat) - 버그 수정 
@@ -68,4 +69,5 @@ ex)
 * ![refactoring](https://img.shields.io/badge/refactoring-C5DEF5?style=flat) - 리팩토링
 
 ### Project
+
 ### Milestone
