@@ -65,7 +65,7 @@ ex)
 * ![wonfix](https://img.shields.io/badge/wonfix-ffffff?style=flat) - 기능의 문제나 오타 발생
 * ![block](https://img.shields.io/badge/block-5319E7?style=flat) - 블록 추가/삭제/수정
 * ![documentation](https://img.shields.io/badge/documentation-0075ca?style=flat) - 문서
-* ![enhancement](https://img.shields.io/badge/bugfix-000000?enhancement=flat) - 새로운 기능
+* ![enhancement](https://img.shields.io/badge/enhancement-000000?style=flat) - 새로운 기능
 * ![help wanted](https://img.shields.io/badge/helpwanted-008672?style=flat) - 도움이 필요함
 * ![hotfix](https://img.shields.io/badge/hotfix-B60205?style=flat) - 빠른 버그 수정
 * ![question](https://img.shields.io/badge/question-0E8A16?style=flat) - 질문 요청
