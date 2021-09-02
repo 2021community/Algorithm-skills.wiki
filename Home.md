@@ -1,5 +1,6 @@
 ## 프로젝트 소개
-충북 오픈소스 소프트웨어 커뮤니티
+'Web-skills' 오픈소스를 알고리즘 코딩테스트 합격을 위한 로드맵인 'Algorithm-skills'로 재구성했습니다.<br>
+https://2021community.github.io/Algorithm-skills/
 
 
 ## 참여한 사람
