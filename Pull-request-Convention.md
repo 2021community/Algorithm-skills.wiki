@@ -1,3 +1,9 @@
+## Title
+[{분야}] {이슈 제목} (#{이슈 번호})
+
+ex)
+[블록 추가] 알고리즘 - 기초 블록들 추가 (#1)
+
 ## 아래의 PullRequest Template에 맞춰 내용을 작성한다.
 ``` 
 ### **간략한 작업 요약**
@@ -28,11 +34,11 @@ ex)
 - [ ] 커밋메세지가 바르게 올라왔나요?
 - [ ] `feature/#47-{이름}`브랜치가 base 브랜치인 `feature/#47`로 병합되도록 해놨나요?(#47번 이슈에 대한 풀리퀘스트에만 추가)
 ```
-## 오른쪽 사이드의 정보 명시
+## Sida Bar
 체계적으로 구분된 작업과 효율적인 협업을 위해 오른쪽의 정보들을 꼭 지정한다.
-- Assignees<br>
+* ### Assignees<br>
 풀리퀘스트를 보내는 본인으로 지정한다.
-- Labels<br>
+* ### Labels<br>
 작업내용에 해당되는 Label을 지정한다.<br>
 
 |Label|내용|
@@ -47,11 +53,11 @@ ex)
 |![bugfix](https://img.shields.io/badge/bugfix-FBCA04?style=flat)|버그 수정|
 |![hotfix](https://img.shields.io/badge/hotfix-B60205?style=flat)|빠른 버그 수정|
 
-- Projects<br>
+* ### Projects<br>
 현재 진행중인 프로젝트인 **2021년 커뮤니티 프로젝트**로 지정한다.
-- Milestone<br>
+* ### Milestone<br>
 **알고리즘 스킬스**로 지정한다.
-- Linked issues<br>
+* ### Linked issues<br>
 풀리퀘스트를 생성하고 난 뒤 연관된 이슈를 지정한다.
 
 
