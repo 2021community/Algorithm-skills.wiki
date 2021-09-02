@@ -1,5 +1,5 @@
 ##  🚪 Guide
-[Branch Convention] (https://github.com/2021community/Algorithm-skills/wiki/Branch-Convention)
+[Branch Convention](https://github.com/2021community/Algorithm-skills/wiki/Branch-Convention)
 [규칙](https://github.com/2021community/Algorithm-skills/wiki/%E2%9A%A0%EF%B8%8F-%EA%B7%9C%EC%B9%99-%E2%9A%A0%EF%B8%8F)
 
 [약속](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%A4%99%F0%9F%8F%BB-%EC%95%BD%EC%86%8D-%F0%9F%A4%99%F0%9F%8F%BB)
