@@ -37,7 +37,7 @@ ex)
 
 |Label|내용|
 |:---:|:---:|
-|![enhancement](https://img.shields.io/badge/bugfix-000000?enhancement=flat)|새로운 기능|
+|![enhancement](https://img.shields.io/badge/enhancement-000000?style=flat)|새로운 기능|
 |![block](https://img.shields.io/badge/block-5319E7?style=flat)|블록 추가/삭제/수정|
 |![documentation](https://img.shields.io/badge/documentation-0075ca?style=flat)|문서|
 |![help wanted](https://img.shields.io/badge/helpwanted-008672?style=flat)|도움이 필요함|
