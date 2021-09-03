@@ -1,4 +1,6 @@
 ##  🚪 Guide
+[기본 정책](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%A4%99%F0%9F%8F%BB-%EC%95%BD%EC%86%8D-%F0%9F%A4%99%F0%9F%8F%BB)
+
 [Issue Convention](https://github.com/2021community/Algorithm-skills/wiki/Issue-Convention)
 
 [Branch Convention](https://github.com/2021community/Algorithm-skills/wiki/Branch-Convention)
