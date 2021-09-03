@@ -40,10 +40,10 @@ ex)
 ## Sida Bar
 체계적으로 구분된 작업과 효율적인 협업을 위해 오른쪽의 정보들을 꼭 지정한다.
 
-* ### Assignees<br>
+### Assignees<br>
 풀리퀘스트를 보내는 본인으로 지정한다.
 
-* ### Labels<br>
+### Labels<br>
 작업내용에 해당되는 Label을 지정한다.<br>
 
 |Label|내용|
@@ -58,13 +58,13 @@ ex)
 |![bugfix](https://img.shields.io/badge/bugfix-FBCA04?style=flat)|버그 수정|
 |![hotfix](https://img.shields.io/badge/hotfix-B60205?style=flat)|빠른 버그 수정|
 
-* ### Projects<br>
+### Projects<br>
 현재 진행중인 프로젝트인 **2021년 커뮤니티 프로젝트**로 지정한다.
 
-* ### Milestone<br>
+### Milestone<br>
 **알고리즘 스킬스**로 지정한다.
 
-* ### Linked issues<br>
+### Linked issues<br>
 풀리퀘스트를 생성하고 난 뒤 연관된 이슈를 지정한다.
 
 ## 주의사항
