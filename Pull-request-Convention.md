@@ -6,7 +6,7 @@
 
 ex) [블록 추가] 알고리즘 - 기초 블록들 추가 (#1)
 
-## PullRequest Template
+## Comment(PullRequest Template)
 ``` 
 ### **간략한 작업 요약**
 어떤 작업을 했는지 간단하게 작업 내용을 요약해서 서술한다.
