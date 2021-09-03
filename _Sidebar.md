@@ -3,11 +3,11 @@
 
 [Issue Convention](https://github.com/2021community/Algorithm-skills/wiki/Issue-Convention)
 
+[Pull request Convention](https://github.com/2021community/Algorithm-skills/wiki/Pull-request-Convention)
+
 [Branch Convention](https://github.com/2021community/Algorithm-skills/wiki/Branch-Convention)
 
 [Commit Convention](https://github.com/2021community/Algorithm-skills/wiki/Commit-Convention)
-
-[Pull request Convention](https://github.com/2021community/Algorithm-skills/wiki/Pull-request-Convention)
 
 [버전 체계 관리](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%9B%A0-%EB%B2%84%EC%A0%84-%EC%B2%B4%EA%B3%84-%EA%B4%80%EB%A6%AC-%F0%9F%9B%A0)
 
