@@ -1,3 +1,5 @@
+## 브랜치 이름 명명 규칙
+
 * feature - 기능적인 부분 <br>
 * hotfix - 급한 버그 수정 <br>
 * bugfix - 버그 수정 <br>
@@ -16,7 +18,7 @@ bugfix/#{issue_number}
 ex) ``hotfix/#1`` <br>
 ex) ``feature/#47-moonhyung`` <br> <br>
 
-# git flow
+## git flow
 
 `feature`/`bugfix` -> `develop` -> `main` <br>
 　　　　　　　　　　`hotfix` -> `main`
