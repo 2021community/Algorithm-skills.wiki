@@ -1,4 +1,4 @@
-## Title
+## 🤍 Title
 
 * 핵심 내용을 간결하게 적는다.
 * .(온점)을 사용하지 않는다.
@@ -8,7 +8,7 @@
 
   ex) 배경 이미지 바꾸기
 
-## Comment(Issue Template)
+## ✒ Comment(Issue Template)
 ### feature_request
 기능 관련 이슈 생성 시 사용하는 템플릿
 
@@ -66,7 +66,7 @@ ex)
 기타 참고사항 등을 적는다.
 ```
 
-## Side Bar
+## 💡 Side Bar
 체계적으로 구분된 작업과 효율적인 협업을 위해 Side Bar의 정보들을 꼭 지정한다.
 
 ### Assignees
