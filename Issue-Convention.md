@@ -12,7 +12,7 @@
 ### feature_request
 기능 관련 이슈 생성 시 사용하는 템플릿
 
-labels: enhancement
+Labels: enhancement
 
 ```
 ### **이런걸 할겁니다.**
@@ -35,7 +35,7 @@ ex)
 ### bug_report
 버그 관련 이슈 생성 시 사용하는 템플릿
 
-labels: bugfix(or hotfix), wontfix
+Labels: bugfix(or hotfix), wontfix
 
 ```
 ### **어떤 버그인가요?**
@@ -66,7 +66,7 @@ ex)
 기타 참고사항 등을 적는다.
 ```
 
-## Side bar
+## Side Bar
 체계적으로 구분된 작업과 효율적인 협업을 위해 Side Bar의 정보들을 꼭 지정한다.
 
 ### Assignees
