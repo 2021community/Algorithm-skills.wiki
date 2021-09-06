@@ -1,5 +1,5 @@
 ##  🚪 Guide
-[💻 기본 정책](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%A4%99%F0%9F%8F%BB-%EA%B8%B0%EB%B3%B8%EC%A0%95%EC%B1%85-%F0%9F%A4%99%F0%9F%8F%BB)
+[기본 정책](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%A4%99%F0%9F%8F%BB-%EA%B8%B0%EB%B3%B8%EC%A0%95%EC%B1%85-%F0%9F%A4%99%F0%9F%8F%BB)
 
 [Issue Convention](https://github.com/2021community/Algorithm-skills/wiki/Issue-Convention)
 
