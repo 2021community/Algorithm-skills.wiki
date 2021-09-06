@@ -1,10 +1,10 @@
-## Title
+## 💗 Title
 
 * 형식 : [{분류}] {이슈 제목} (#{이슈 번호})
 
   ex) [블록 추가] 알고리즘 - 기초 블록들 추가 (#1)
 
-## Comment(PullRequest Template)
+## 🖍 Comment(PullRequest Template)
 ``` 
 ### **간략한 작업 요약**
 어떤 작업을 했는지 간단하게 작업 내용을 요약해서 서술한다.
@@ -35,7 +35,7 @@ ex)
 - [ ] `feature/#47-{이름}`브랜치가 base 브랜치인 `feature/#47`로 병합되도록 해놨나요?(#47번 이슈에 대한 풀리퀘스트에만 추가)
 ```
 
-## Side Bar
+## 🔮 Side Bar
 체계적으로 구분된 작업과 효율적인 협업을 위해 Side Bar의 정보들을 꼭 지정한다.
 
 ### Assignees
