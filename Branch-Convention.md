@@ -18,14 +18,14 @@ hotfix/#{issue_number}
 ex) ``hotfix/#1`` <br>
 ex) ``feature/#47-moonhyung`` <br> <br>
 
-## 🌊 git flow
-
-`feature`/`bugfix` -> `develop` -> `main` <br>
-　　　　　　　　　　`hotfix` -> `main`
-
 ## 🚨 주의 사항 
 * 새로운 브랜치를 분기 할 때, 꼭 분기점을 확인한다.
   * feature 브랜치는 develop
   * featrue/#47-{이름} 브랜치는 featrue/#47
   * bugfix 브랜치는 develop
   * hotfix 브랜치는 main
+
+### 🌊 git flow
+
+`feature`/`bugfix` -> `develop` -> `main` <br>
+　　　　　　　　　　`hotfix` -> `main`
