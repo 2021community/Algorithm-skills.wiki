@@ -18,7 +18,7 @@ hotfix/#{issue_number}
 ex) ``hotfix/#1`` <br>
 ex) ``feature/#47-moonhyung`` <br> <br>
 
-## git flow
+## 🌊 git flow
 
 `feature`/`bugfix` -> `develop` -> `main` <br>
 　　　　　　　　　　`hotfix` -> `main`
