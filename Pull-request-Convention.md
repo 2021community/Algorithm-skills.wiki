@@ -1,10 +1,8 @@
 ## Title
 
-분류와 이슈제목, 이슈번호를 적는다.
+* 형식 : [{분류}] {이슈 제목} (#{이슈 번호})
 
-[{분류}] {이슈 제목} (#{이슈 번호})
-
-ex) [블록 추가] 알고리즘 - 기초 블록들 추가 (#1)
+  ex) [블록 추가] 알고리즘 - 기초 블록들 추가 (#1)
 
 ## Comment(PullRequest Template)
 ``` 
@@ -38,13 +36,13 @@ ex)
 ```
 
 ## Side Bar
-체계적으로 구분된 작업과 효율적인 협업을 위해 오른쪽의 정보들을 꼭 지정한다.
+체계적으로 구분된 작업과 효율적인 협업을 위해 Side Bar의 정보들을 꼭 지정한다.
 
-### Assignees<br>
+### Assignees
 풀리퀘스트를 보내는 본인으로 지정한다.
 
-### Labels<br>
-작업내용에 해당되는 Label을 지정한다.<br>
+### Labels
+작업내용에 해당되는 Label을 지정한다.
 
 |Label|내용|
 |:---:|:---:|
@@ -54,17 +52,16 @@ ex)
 |![help wanted](https://img.shields.io/badge/helpwanted-008672?style=flat)|도움이 필요함|
 |![question](https://img.shields.io/badge/question-0E8A16?style=flat)|질문 요청|
 |![refactoring](https://img.shields.io/badge/refactoring-C5DEF5?style=flat)|리팩토링|
-|![wonfix](https://img.shields.io/badge/wonfix-ffffff?style=flat)|기능의 문제나 오타 발생|
-|![bugfix](https://img.shields.io/badge/bugfix-FBCA04?style=flat)|버그 수정|
-|![hotfix](https://img.shields.io/badge/hotfix-B60205?style=flat)|빠른 버그 수정|
+|![bugfix](https://img.shields.io/badge/bugfix-FBCA04?style=flat)|버그 수정 완료|
+|![hotfix](https://img.shields.io/badge/hotfix-B60205?style=flat)|빠른 버그 수정 완료|
 
-### Projects<br>
+### Projects
 현재 진행중인 프로젝트인 **2021년 커뮤니티 프로젝트**로 지정한다.
 
-### Milestone<br>
+### Milestone
 **알고리즘 스킬스**로 지정한다.
 
-### Linked issues<br>
+### Linked issues
 풀리퀘스트를 생성하고 난 뒤 연관된 이슈를 지정한다.
 
 ## 🚨 주의사항
