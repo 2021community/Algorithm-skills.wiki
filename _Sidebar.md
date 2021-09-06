@@ -13,7 +13,7 @@
 
 ## 💻 What to do
 
-[역할](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%EC%97%AD%ED%95%A0-%F0%9F%91%A9%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6)
+[역할](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%91%A9%F0%9F%8F%BB-%EC%97%AD%ED%95%A0-%F0%9F%91%A6%F0%9F%8F%BB)
 
 ## 📝 Daily Meeting
 
