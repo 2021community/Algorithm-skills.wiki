@@ -22,3 +22,4 @@
 ##  📃 Reference
 
 [참고 자료](https://github.com/2021community/Algorithm-skills/wiki/%F0%9F%93%9A-%EC%B0%B8%EA%B3%A0-%EC%9E%90%EB%A3%8C-%F0%9F%93%9A)
+[멘토링 일지](https://github.com/2021community/Algorithm-skills/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
