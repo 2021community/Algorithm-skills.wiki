@@ -8,8 +8,8 @@
 main
 develop
 feature/#{issue_number}
-hotfix/#{issue_number}
 bugfix/#{issue_number}
+hotfix/#{issue_number}
 
 예외) README를 작업할 때에는 
  - base 브랜치를 'feature/#47' 로 한다.
@@ -27,4 +27,5 @@ ex) ``feature/#47-moonhyung`` <br> <br>
 * 새로운 브랜치를 분기 할 때, 꼭 분기점을 확인한다.
   * feature 브랜치는 develop
   * featrue/#47-{이름} 브랜치는 featrue/#47
+  * bugfix 브랜치는 develop
   * hotfix 브랜치는 main
