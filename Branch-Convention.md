@@ -24,4 +24,7 @@ ex) ``feature/#47-moonhyung`` <br> <br>
 　　　　　　　　　　`hotfix` -> `main`
 
 ## 🚨 주의 사항 
-* 새로운 브랜치를 분기 할 때, 꼭 **develop** 브랜치로부터 분기한다.
+* 새로운 브랜치를 분기 할 때, 꼭 분기점을 확인한다.
+  * feature 브랜치는 develop
+  * featrue/#47-{이름} 브랜치는 featrue/#47
+  * hotfix 브랜치는 main
